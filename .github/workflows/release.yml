@@ -24,6 +24,9 @@ jobs:
         with:
           node-version: 22
 
+      - name: Install CoffeeScript
+        run: npm install -g coffeescript@1.12.7
+
       - name: Install golang
         uses: actions/setup-go@v6
         with:
