@@ -247,7 +247,6 @@ class TrayActivityStatisticApp extends TrayApp
                 that.getActivityStats().then((stats) ->
                     popup = new CUI.Popover
                         element: btn
-                        trigger: 'click'
                         placement: "ws"
                         pane:
                             # titel of popovers
