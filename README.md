@@ -10,7 +10,7 @@ The plugin automatically refreshes the statistics every 10 seconds.
 
 ## Installation
 
-Download the ZIP file from the [releases page](https://github.com/programmfabrik/fylr-plugin-tray-activitystatistic/releases/latest/download/fylr-plugin-tray-activitystatistic.zip) and install it using the plugin manager in the fylr admin interface.
+Download the latest plugin ZIP from [releases/latest/download/fylr-plugin-tray-activitystatistic.zip](https://github.com/programmfabrik/fylr-plugin-tray-activitystatistic/releases/latest/download/fylr-plugin-tray-activitystatistic.zip) and install it using the plugin manager in the fylr admin interface.
 
 **Alternatively**, you can build it yourself:
 
