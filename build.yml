@@ -1,0 +1,11 @@
+# Build configuration for fylr-build-plugin
+server:
+  install:
+    - l10n
+
+webfrontend:
+  bundles:
+    - sources:
+        - webfrontend/tray-activitystatistic.coffee
+  install:
+    - webfrontend/tray-activitystatistic.css

@@ -1,0 +1,21 @@
+key,de-DE,en-US
+tray-activitystatistic.aktivitätsstatistik,Aktivitätsstatistik,Activity Statistics
+tray-activitystatistic.bearbeitungen,Bearbeitungen,Updates
+tray-activitystatistic.neuanlagen,Neuanlagen,Inserts
+tray-activitystatistic.löschungen,Löschungen,Deletes
+tray-activitystatistic.letzte_stunde,letzte Stunde,last hour
+tray-activitystatistic.letzte_6_stunden,letzte 6 Stunden,last 6 hours
+tray-activitystatistic.letzte_12_stunden,letzte 12 Stunden,last 12 hours
+tray-activitystatistic.letzte_24_stunden,letzte 24 Stunden,last 24 hours
+tray-activitystatistic.aktivitäten,Aktivitäten,Activities
+tray-activitystatistic.insgesamt,insgesamt,total
+tray-activitystatistic-button.popover.headline,Aktivitätsstatistik,Activity Statistics
+tray-activitystatistic.OBJECT_UPDATE,Bearbeitungen,Updates
+tray-activitystatistic.OBJECT_INSERT,Neuanlagen,Inserts
+tray-activitystatistic.OBJECT_DELETE,Löschungen,Deletes
+tray-activitystatistic.DETAIL_VIEW,Detailansicht,Detail View
+tray-activitystatistic.SEARCH,Suche,Search
+tray-activitystatistic.USER_COUNT,Anzahl Benutzer,User Count
+tray-activitystatistic.suchen,Suchen,Search
+tray-activitystatistic.detailansichten,Detailansichten,Detail Views
+tray-activitystatistic-button.tooltip,Aktivität: Aktionen / Nutzer,Activity: Actions / Users

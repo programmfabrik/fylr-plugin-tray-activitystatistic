@@ -1,0 +1,20 @@
+plugin:
+  name: tray-activitystatistic
+  version: "1.0"
+  l10n: l10n/tray-activitystatistic.csv
+  url: https://github.com/programmfabrik/fylr-plugin-tray-activitystatistic
+  displayname:
+    de-DE: Tray Activity-Statistik
+    en-US: Tray Activity Statistics
+  info:
+    de-DE: Zeigt Aktivitätsstatistiken im Tray-Icon an
+    en-US: Display activity statistics in tray icon
+  server:
+    api-version:
+      require: 1
+  webfrontend:
+    url: tray-activitystatistic.js
+    css: tray-activitystatistic.css
+
+
+base_url_prefix: "webfrontend"
