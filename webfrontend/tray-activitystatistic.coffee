@@ -89,21 +89,23 @@ class TrayActivityStatisticApp extends TrayApp
 
         eventTypes = typesArray.map((type) -> type.eventType).join(',')
 
-        url = "/api/v1/event/list?limit=1000&offset=0&type=#{eventTypes}&date_from=#{encodeURIComponent(dateFrom)}&sort=_id.DESC"
-        
-        # Get the access token from the session
-        accessToken = ez5.session.token ? ez5.session.data.access_token
-        
-        # Fetch with Bearer token authorization
-        return fetch(url, {
-            method: 'GET'
-            headers:
-                'Accept': 'application/json'
-                'Authorization': "Bearer #{accessToken}"
-        }).then((response) ->
-            if not response.ok
-                throw new Error("API returned status #{response.status}")
-            return response.json()
+        # ez5.api and not a plain fetch: it asks the server the frontend is connected to,
+        # and a rejected token ends at the login instead of being sent again
+        return new Promise((resolve, reject) ->
+            ez5.api.event(
+                api: "/list"
+                data:
+                    limit: 1000
+                    offset: 0
+                    type: eventTypes
+                    date_from: dateFrom
+                    sort: "_id.DESC"
+                handle_error: -> true
+            ).done((data) ->
+                resolve(data)
+            ).fail((xhr) ->
+                reject(new Error("API returned status #{xhr?.status}"))
+            )
         ).then((data) ->
 
             # generate stats-structure from types           
