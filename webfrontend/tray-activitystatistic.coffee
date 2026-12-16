@@ -277,10 +277,10 @@ class TrayActivityStatisticApp extends TrayApp
         # Initial render
         CUI.dom.append(@display, @getTrayButtons())
         
-        # Update every 10 seconds
+        # Update every 60 seconds
         @updateInterval = setInterval(=>
             @updateDisplay()
-        , 10000)
+        , 60000)
         
         return @display
 
